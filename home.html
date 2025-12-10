@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Smarthome</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- AOS CSS -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+<!-- AOS JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="shortcut icon" href="images/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="MyWebSite" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+  </head>
+  <body>
+    <main>
+      <nav class="navbar navbar-expand-lg navbar-light bg-light custom-navbar">
+        <div class="container d-flex align-items-center justify-content-between">
+          <!-- Optional: Brand or Logo -->
+        
+          <a class="navbar-brand mr-4" href="home.html">
+            <img src="images/smart_logo.png" class="logo-img" alt="Logo">
+          </a>
+        
+          <!-- Toggler button for smaller screens -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="navbarsExample04" aria-controls="navbarsExample04" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <!-- Collapsible content -->
+          <div class="collapse navbar-collapse justify-content-end mr-auto" id="navbarsExample04">
+            
+            <ul class="navbar-nav mb-2 mb-lg-0 ms-auto">
+              
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="home.html">Home</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="smarthomeauto.html" target="_self">Smart Home Automation</a></li>
+                  <li><a class="dropdown-item" href="smartlighting.html" target="_self">Smart Lighting</a></li>
+                  <li><a class="dropdown-item" href="smartheating.html" target="_self">Climate Control</a></li>
+                  <li><a class="dropdown-item" href="multiroomaudiovideo.html" target="_self">MultiRoom Audio Video</a></li>
+                  <li><a class="dropdown-item" href="smartsecurity.html" target="_self">Smart Home Security</a></li>
+                  <li><a class="dropdown-item" href="blindsandcurtains.html" target="_self">Blinds and Curtains</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="howework.html" target="_self">How we work</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="blog.html" target="_self">Blog</a>
+              </li>
+              
+             <li class="nav-item">
+                <a class="nav-link" href="contact.html" target="_self">Contact</a>
+              </li>
+            </ul>
+           
+          </div>
+        </div>
+      </nav>
+<!-- Hero -->
+<div class="p-5 text-center bg-image position-relative" 
+     style="background-image: url('images/hero_smart1.jpg'); height: 400px; background-size: cover; background-position: center;">
+  
+  <!-- Mask Overlay -->
+  <div class="mask" >
+    
+    <!-- Centered Content -->
+    <div class="d-flex justify-content-center align-items-center h-100">
+      <div class="text-white">
+        <h1 class="mb-3">Smarter Living Starts Here</h1>
+        <h4 class="mb-3">Control your lights, climate, and security with one system.</h4>
+        <a data-mdb-ripple-init class="btn btn-outline-light btn-lg" href="#!" role="button">Call to action</a>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Hero -->
+ 
+
+
+          
+<div class="container-md">
+  <div class="row featurette justify-content-center align-items-center">
+    <div class="col-md-7">
+      <h2 class="featurette-heading fw-normal lh-1 mt-3">
+        What We Do
+      </h2>
+      <p class="lead mt-3">
+        At Smartech, we design and deliver smart home solutions that make everyday living more convenient, secure, and energy-efficient.
+         From intelligent lighting and climate control to home security, entertainment systems, and voice integration, we create connected environments tailored to modern lifestyles. 
+         Our goal is to bring comfort, safety, and simplicity into your home through innovative technology that works seamlessly in the background — so you can enjoy more control, peace of mind, and a truly smarter way of living.
+      </p>
+    </div>
+    <div class="col-md-5">
+      <img src="images/what_we_do.jpg" class="featurette-image img-fluid" alt="Placeholder: 500x500">
+    </div>
+  </div>
+</div>
+
+<section class="py-5 bg-light" id="how-it-works">
+  <div class="container text-center" data-aos="fade-up">
+    <h2 class="mb-4">How It Works</h2>
+    <p class="mb-5 text-muted">Your smart home journey in four simple steps</p>
+    
+    <div class="row">
+      <!-- Step 1 -->
+      <div class="col-md-3 mb-4" data-aos="zoom-in" data-aos-delay="100">
+        <div class="p-4 border rounded shadow-sm bg-white h-100">
+          <div class="mb-3">
+            <i class="bi bi-chat-dots fs-1 text-primary"></i>
+          </div>
+          <h5>1. Consultation</h5>
+          <p class="text-muted">We listen to your needs and explore your smart home goals.</p>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="col-md-3 mb-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="p-4 border rounded shadow-sm bg-white h-100">
+          <div class="mb-3">
+            <i class="bi bi-puzzle fs-1 text-success"></i>
+          </div>
+          <h5>2. Custom Design</h5>
+          <p class="text-muted">We create a solution tailored to your home and lifestyle.</p>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="col-md-3 mb-4" data-aos="zoom-in" data-aos-delay="300">
+        <div class="p-4 border rounded shadow-sm bg-white h-100">
+          <div class="mb-3">
+            <i class="bi bi-tools fs-1 text-warning"></i>
+          </div>
+          <h5>3. Installation</h5>
+          <p class="text-muted">Our technicians handle the full setup, hassle-free.</p>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="col-md-3 mb-4" data-aos="zoom-in" data-aos-delay="400">
+        <div class="p-4 border rounded shadow-sm bg-white h-100">
+          <div class="mb-3">
+            <i class="bi bi-headset fs-1 text-danger"></i>
+          </div>
+          <h5>4. Support</h5>
+          <p class="text-muted">Enjoy ongoing support and system updates anytime.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5 bg-dark text-white">
+  <div class="container">
+    <h2 class="text-center mb-5" data-aos="fade-up">Why Choose Smartech</h2>
+    
+         
+<div class="container py-5">
+  <div class="row g-4">
+
+    <!-- Climate Control -->
+    <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+      <a href="smartheating.html" class="text-decoration-none">
+      <div class="card bg-secondary h-100 text-center p-4 border-0">
+        <div class="mb-3">
+          <i class="bi bi-thermometer-half fs-1" style="color:#fd7e14;"></i>
+        </div>
+        <h5 class="card-title">Climate Control</h5>
+        <p class="card-text">Manage heating and cooling to save energy and stay comfortable year-round.</p>
+      </div>
+      </a>
+    </div>
+
+    <!-- Home Security -->
+    <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+      <a href="smartsecurity.html" class="text-decoration-none">
+      <div class="card bg-secondary h-100 text-center p-4 border-0">
+        <div class="mb-3">
+          <i class="bi bi-shield-lock fs-1" style="color:#28a745;" ></i>
+        </div>
+        <h5 class="card-title">Home Security</h5>
+        <p class="card-text">Protect your home with smart locks, cameras, and real-time alerts.</p>
+      </div>
+      </a>
+    </div>
+
+    <!-- Home Network -->
+    <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+      <a href="smartnetwork.html" class="text-decoration-none">
+      <div class="card bg-secondary h-100 text-center p-4 border-0">
+        <div class="mb-3">
+          <i class="bi bi-wifi fs-1 text-white"></i>
+        </div>
+        <h5 class="card-title">Home Network</h5>
+        <p class="card-text">Enjoy seamless connectivity with a reliable and secure home network.</p>
+      </div>
+      </a>
+    </div>
+
+    <!-- Blinds & Curtains -->
+    <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+      <a href="blindsandcurtains.html" class="text-decoration-none">
+      <div class="card bg-secondary h-100 text-center p-4 border-0">
+        <div class="mb-3">
+          <i class="bi bi-layout-split fs-1 text-purple"></i>
+        </div>
+        <h5 class="card-title">Blinds & Curtains</h5>
+        <p class="card-text">Automate blinds and curtains for comfort, privacy, and energy efficiency.</p>
+      </div>
+      </a>
+    </div>
+
+    <!-- Light Control -->
+    <div class="col-md-3" data-aos="fade-up" data-aos-delay="100">
+      <a href="smartlighting.html" class="text-decoration-none">
+      <div class="card bg-secondary h-100 text-center p-4 border-0">
+        <div class="mb-3">
+          <i class="bi bi-lightbulb fs-1 text-warning"></i>
+        </div>
+        <h5 class="card-title">Light Control</h5>
+        <p class="card-text">Set the perfect mood with smart, customizable lighting options.</p>
+      </div>
+      </a>
+    </div>
+
+    <!-- Multi-Room Audio -->
+    <div class="col-md-3" data-aos="fade-up" data-aos-delay="200">
+      <a href="multiroomaudiovideo.html" class="text-decoration-none">
+      <div class="card bg-secondary h-100 text-center p-4 border-0">
+        <div class="mb-3">
+          <i class="bi bi-music-note-beamed fs-1 text-info"></i>
+        </div>
+        <h5 class="card-title">Multi-Room Audio</h5>
+        <p class="card-text">Stream music seamlessly in every room with integrated audio systems.</p>
+      </div>
+      </a>
+    </div>
+
+    <!-- Home Cinema -->
+    <div class="col-md-3" data-aos="fade-up" data-aos-delay="300">
+      <a href="smartcinema.html" class="text-decoration-none">
+      <div class="card bg-secondary h-100 text-center p-4 border-0">
+        <div class="mb-3">
+          <i class="bi bi-tv fs-1 text-danger"></i>
+        </div>
+        <h5 class="card-title">Home Cinema</h5>
+        <p class="card-text">Bring the big screen experience home with immersive sound and visuals.</p>
+      </div>
+    </a>
+    </div>
+
+    <!-- Intercoms -->
+    <div class="col-md-3" data-aos="fade-up" data-aos-delay="400">
+      <a href="smartintercoms.html" class="text-decoration-none">
+      <div class="card bg-secondary h-100 text-center p-4 border-0">
+        <div class="mb-3">
+          <i class="bi bi-chat-dots fs-1 text-info"></i>
+        </div>
+        <h5 class="card-title">Intercoms</h5>
+        <p class="card-text">Stay connected across your home with modern intercom solutions.</p>
+      </div>
+      </a>
+    </div>
+  </div>
+</div>
+            </div>
+          </section>
+          
+          <section class="py-5 bg-dark" style="padding: 60px 0;">
+            <div class="container">
+              <div class="row justify-content-center align-items-center">
+                
+                <!-- Left side: Text content -->
+                <div class="col-md-5 text-white mb-4 mb-md-0">
+                  <h2>Get in Touch</h2>
+                  <p>We’re here to help with your smart home needs. Whether you have questions, want a demo, or need support, just fill out the form and we’ll get back to you shortly.</p>
+                  <p>Phone: 07512733211</p>
+                  <p>Email: fi.hometechsmart@gmail.com</p>
+                </div>
+                
+                <!-- Right side: Contact form -->
+                <div class="col-md-6">
+                  <div class="p-4 rounded">
+                    <form>
+                      <div class="mb-3">
+                        <label for="name" class="form-label text-white">Name</label>
+                        <input type="text" class="form-control" id="name" placeholder="Your full name" required style="background-color: #000; color: #fff; border-color: #444;">
+                        <div class="invalid-feedback">
+                          Please enter your name.
+                        </div>
+                      </div>
+          
+                      <div class="mb-3">
+                        <label for="email" class="form-label text-white">Email address</label>
+                        <input type="email" class="form-control" id="email" placeholder="name@example.com" required style="background-color: #000; color: #fff; border-color: #444;">
+                        <div class="invalid-feedback">
+                          Please enter a valid email address.
+                        </div>
+                      </div>
+          
+                      <div class="mb-3">
+                        <label for="message" class="form-label text-white">Message</label>
+                        <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..." required style="background-color: #000; color: #fff; border-color: #444;"></textarea>
+                        <div class="invalid-feedback">
+                          Please enter your message.
+                        </div>
+                      </div>
+          
+                      <button type="submit" class="btn btn-primary" style="width:25%;">Send Message</button>
+                    </form>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </section>
+          <div class="container"> 
+            <footer class="py-3 my-4"> <ul class="nav justify-content-center border-bottom pb-3 mb-3">
+               <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Home</a></li> 
+               <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Features</a></li>
+                <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Pricing</a></li> 
+                <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">FAQs</a></li> 
+                <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">About</a></li> </ul> 
+         </footer> 
+              </div>
+          
+          
+    </main>
+    <script src="index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    
+
+    <script>
+      AOS.init({
+    duration: 1000,  // animation duration (ms)
+    offset: 120,     // distance from the top before triggering
+    once: true       // whether animation should happen only once
+  });
+
+  // Bootstrap form validation
+  (() => {
+    'use strict'
+    const forms = document.querySelectorAll('form')
+    Array.from(forms).forEach(form => {
+      form.addEventListener('submit', event => {
+        if (!form.checkValidity()) {
+          event.preventDefault()
+          event.stopPropagation()
+        }
+        form.classList.add('was-validated')
+      }, false)
+    })
+  })();
+                // Get current URL path
+                const currentPage = window.location.pathname.split("/").pop();
+      
+      // Loop through all nav links
+      document.querySelectorAll(".nav-link").forEach(link => {
+        const linkPage = link.getAttribute("href");
+    
+        // If link matches current page, make it active
+        if (linkPage === currentPage) {
+          link.classList.add("active");
+          link.setAttribute("aria-current", "page");
+        } else {
+          link.classList.remove("active");
+          link.removeAttribute("aria-current");
+        }
+      });
+      </script>
+  </body>
+</html>
